@@ -1,0 +1,811 @@
+{# Looking fot these files in given path #}
+{% use '_metas-and-scripts.html.twig' %}
+{% use '_header-and-share.html.twig' %}
+{% use '_html-elements.html.twig' %}
+
+<!DOCTYPE html>
+
+<html lang="fr" class="h-full relative">
+    <head>
+    {{ block("consent") }}
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link href="https://cdn.jsdelivr.net/gh/StephanWagner/jBox@v1.3.3/dist/jBox.all.min.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/normalize.css" />
+    <link rel="stylesheet" href="css/main.css" />
+
+    {{ block("head_brand") }}
+</head>
+
+<body class="bg-white h-full">
+    <div class="wrapper bg-slate-100">
+        <!-- {{ block('loading_overlay') }} -->
+        {{ block("gtm") }}
+
+        {{ block("header") }}
+        {{ block("menu_overlay") }}
+
+        <div class="hero container max-w-screen-2xl md:flex flex-row relative overflow-hidden">
+            <div class="absolute inset-0 w-full h-full">
+               
+                <!-- Fallback for browsers that don't support video -->
+                <div class="video-placeholder absolute inset-0 w-full h-full bg-cover bg-center" style="background-image: url('img/this/webp/r0005710.webp')">
+                </div>
+            </div>
+
+            <!-- Hero Content -->
+			<!-- Titre article-->
+            <h1 class=" absolute text-black -bottom-6 left-0 p-4 pb-5 md:p-6">
+                Volkan Oezdemir<br>n'a pas dit son<br>dernier round
+            </h1>
+        </div>
+
+        <div class="container max-w-screen-2xl px-4 relative bg-white">
+            <script async src="//www.instagram.com/embed.js"></script>
+
+
+            <div class="container max-w-2xl">
+                <div class="chapeau container py-8 max-w-2xl">
+					<!-- chapo-->
+                    <h2 class="text-xl md:text-2xl mt-2 md:mt-12">
+                        Le combattant fribourgeois à l’Ultimate Fighting Championship (UFC) Volkan Oezdemir affrontait son destin en même temps que l’Américain Alonzo Menifield, le 22 novembre dernier, au Qatar. «L’illustré» l’a suivi en exclusivité dans le sang et le luxe de Doha. Immersion totale.
+                    </h2>
+                </div>
+
+
+
+
+                <div class="container flex py-4 max-w-2xl border-y">
+                    <div class="author w-full md:mr-4">		<span class="flex items-center">
+                        <img src="https://storytelling.blick.ch/fr/__is_embed_somewhere/img/antoine-huerlimann.png" alt="Portrait d'Antoine Huerlimann, journaliste Blick" class="hidden md:block rounded-full w-12 mr-2.5">
+                        <div class="align-text-bottom text-xs">
+                            <span class="inline-block font-extrabold"><a href="https://www.blick.ch/fr/auteurs/antoine-hu-rlimann-journaliste-blick-id16519904.html" target="_blank" class="underline">Antoine Hürlimann</a></span><br>
+                            <span class="inline-block">Responsable de l'actualité de L'illustré</span>
+                        </div>
+                    </span>	</div>
+                    {# <div class="author w-36 md:w-52">		<span class="flex items-center">
+                        <img src="https://storytelling.blick.ch/fr/__is_embed_somewhere/img/julie-de-tribolet.webp" alt="Portraot de Julie de Tribolet" class=" hidden md:block rounded-full w-12 mr-2.5">
+                        <div class="align-text-bottom text-xs">
+                            <span class="inline-block font-extrabold">Julie de Tribolet</span>
+                            <span class="inline-block">Photographe / L'illustré</span>
+                        </div>
+                    </span>	</div> #}
+                </div>
+
+
+                
+
+
+
+
+
+
+            <p class="lettrine text-lg font-light mt-8 mb-6">
+                Il est 22 heures passées. Dehors, un puissant souffle venu du désert chauffe les ténèbres qataries à presque 30°C. A l’intérieur de l’arène ABHA de Doha, pleine à craquer, l’atmosphère est carrément caniculaire. La clameur des plus de 7000 spectateurs, venus des quatre coins du monde pour assouvir leur soif de violence, transporte Volkan Oezdemir. 
+            </p>
+
+			
+
+
+
+           
+			<p class="text-lg font-light mb-6">
+				Pectoraux saillants, oreilles en chou-fleur, 1 m 85 pour 93 kilos, le ­combattant suisse apparaît sous les éblouissantes lumières projetées par des dizaines de spots virevoltants du sol au très haut plafond. La star de l’Ultimate Fighting Championship (UFC), célébrissime organisation d’arts martiaux mixtes (MMA) qui revendique 700 millions de fans à travers le monde, effectue sa marche d’honneur entouré de son clan, à la façon d’un antique gladiateur prêt à rencontrer le nocher Charon.
+			</p>
+
+			<!-- Video Background -->
+            
+
+			<figure class="pt-4 mx-0 pb-6 -mx-0 lg:-mx-32 xl:-mx-64">
+				<div class="video-wrapper relative inset-0 w-full aspect-video">
+                <video data-src="https://www.prod.storytelling.blick.ch/fr/__is_embed_somewhere/video/entree.mp4" class="ambiance w-full h-full object-cover video-js" autoplay muted loop playsinline poster="img/this/webp/poster-marche.webp">
+                    <source type="video/mp4"/>
+                </video>
+                <!-- Fallback for browsers that don't support video -->
+                <div class="video-placeholder absolute inset-0 w-full h-full bg-cover bg-center" style="background-image: url('img/this/webp/entree.webp')">
+                </div>
+				
+            </div>
+			<figcaption class="py-2 text-xs">Entouré de son clan, le combattant fribourgeois Volkan Oezdemir pénètre dans l'arène pleine à craquer de Doha, prêt à en découdre.
+						</figcaption>
+			</figure>
+
+           
+
+			<div class="container max-w-2xl relative">
+
+
+
+				<p class="text-lg font-light mb-6 lg:w-3/5">
+					Le Fribourgeois pénètre seul dans la cage renfermant l’octogone dressé pour la première fois, ce 22 novembre, au Qatar. Malgré les cris assourdissants du public et les caméras diffusant le duel en direct à l’échelle planétaire, le Romand de 36 ans reste de marbre. 
+				</p>
+
+				<!-- VIDEO INSIDER	-->
+				<figure class="mx-auto w-full md:w-80 mb-6 lg:absolute lg:-right-28 xl:-right-48 relative md:top-0 pt-4">
+						<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/track/3xf9GbVqLnDgL2x0xztcTV?utm_source=generator&theme=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+					<figcaption class="py-2 text-xs">Pour accompagner ses entrées, le titan a choisi la chanson «A.W.A» du rappeur français Lacrim.
+					</figcaption>
+				</figure>
+
+		
+			</div>
+
+			<p class="text-lg font-light mb-6">
+				Ce dernier nous a affirmé quelques heures plus tôt avec une assurance déstabilisante, presque arrogante, qu’un round sur les trois prévus lui sera largement suffisant pour atomiser l’Américain Alonzo Menifield, son adversaire du soir. Après les paroles tenues derrière les murs de son cinq-étoiles aussi sécurisé qu’un bunker, place aux actes.
+			</p>	
+			
+
+			<p class="text-lg font-light mb-16 md:mb-20">
+                Dans le géant cirque climatisé où la loi du plus fort est l’unique vérité, la sonorisation crache la prose agressive du rappeur français Lacrim: «Qui revient foutre la merde? C’est toujours les mêmes. T’as reconnu l’équipe? » Le colosse transperce du regard son opposant au cou de buffle et aux muscles dorsaux démesurés, lui sculptant des ailes d’ange disgracieuses. Ça y est: seul le retentissement du gong retient encore l’inéluctable. Les sbires du mercenaire helvétique se rongent les sangs. Et nous avec.
+            </p>
+
+
+			
+
+
+        </div>
+
+
+
+        <!-- Illustration entête chapitre 1-->
+        <div class="-mx-4 md:flex flex-row relative overflow-hidden aspect-square md:aspect-video">
+            <!-- Video Wrapper -->
+            <div class="wrapper absolute inset-0 h-full">
+               
+                <div class="absolute inset-0 w-full h-full bg-cover bg-center"
+                    style="background-image: url('img/this/webp/dscf0852.webp')">
+                </div>
+            </div>
+        </div>
+
+        <!-- Texte chapitre 1 -->
+        <div class="container mt-8 max-w-2xl relative">
+            <div class="text-center -mt-20 bg-white text-2xl md:text-5xl font-extrabold md:-mx-6 px-6 py-4 md:py-8  mb-4 md:mb-6"
+                >
+                <span>«No Time» sur le déclin?</span>
+
+            </div>
+
+            <p class="lettrine text-lg font-light mb-6">
+                Avant de plonger au cœur de cet enfer testostéroné, rembobinons la bande. Un simple coup de fil, un brin provocateur, a conduit L’illustré cinq jours durant dans la pétromonarchie gouvernée par la dynastie Al Thani. Il y a un mois, nous appelions le manager de celui qui est surnommé «No Time», en raison des KO expéditifs infligés à bon nombre de ceux qui ont osé le défier: «On nous marmonne que le combat de Volkan, qui sera son 29e en professionnel, signera la fin de sa carrière. C’est vrai?» De l’autre côté du combiné, Frédéric Englund éclate de rire: «Qui vous a dit une connerie pareille?»
+            </p>
+
+           
+
+			<figure class="pt-4 mx-0 pb-6">
+				<div class="container">
+					<div class="w-full">
+						<img src="img/this/webp/map.webp" alt="Portrait de Jørgen Boassen, maçon groenlandais">
+						<figcaption class="py-2 text-xs">C'est la première fois que L'Ultimate Fighting Championship (UFC) organise des combats au Qatar, la pétromonarchie gouvernée par la dynastie Al Thani.
+						</figcaption>
+					</div>
+				</div>
+			</figure>
+
+
+
+
+
+
+
+
+	<div class="container max-w-2xl relative">
+
+                        <p class="text-lg font-light mb-6 md:w-3/5">
+                            Personne, évidemment. Mais une constellation de faits nous l'avait fait imaginer: avant Doha, Volkan Oezdemir n'avait plus mis en bouche son emblématique protège-dents orné d'une croix blanche sur fond rouge depuis une année. Cette dernière apparition, face au Néo-Zélandais Carlos Ulberg à Macao, en Chine, s'était soldée par une défaite. Et puis, entre-temps, l'athlète est devenu papa après avoir ouvert, en mai dernier, sa salle d'entraînement à la caserne de la Poya. La première du canton. A-t-on toujours envie de risquer sa vie quand on vient de la donner? «Son fils est même une motivation supplémentaire pour se battre, rétorque l'agent du volcan au bord de l'éruption, né d'une mère suisse et d'un père turc. Si vous ne me croyez pas, vous n'avez qu'à venir le lui demander à Doha.»
+                        </p>
+
+                        <!-- <figure class="mb-6 md:absolute top-1/2 md:-translate-y-1/2 left-3/4 md:w-48 md:mb-6">
+                            <iframe class="mx-auto instagram-media instagram-media-rendered" id="instagram-embed-0" src="https://www.instagram.com/reel/DFhberJMErU/embed/?cr=1&amp;v=14&amp;wp=652&amp;rd=https%3A%2F%2Fwww.prod.storytelling.blick.ch&amp;rp=%2Ffr%2F2025%2Ftrois-freres-romands-rois-du-cannabis%2F#%7B%22ci%22%3A0%2C%22os%22%3A509.69999998807907%2C%22ls%22%3A274.59999999403954%2C%22le%22%3A408.69999998807907%7D" allowtransparency="true" allowfullscreen="true" frameborder="0" height="613" data-instgrm-payload-id="instagram-media-payload-0" scrolling="no" style="background: white; max-width: 540px; width: calc(100% - 2px); border-radius: 3px; border: 1px solid rgb(219, 219, 219); box-shadow: none; display: block; min-width: 326px; padding: 0px;"></iframe>
+                        </figure> -->
+
+                     
+
+						<figure class="pt-4 mx-0 pb-6 md:absolute top-1/2 md:-translate-y-1/2 left-3/4 w-full md:w-6/12 md:mb-6 mx-auto">
+								<div class="container">
+									<div class="w-full">
+										<img src="img/this/webp/r0005834c.webp" alt="Statue de Hans Egede surplombant Nuuk">
+										<figcaption class="py-2 text-xs">Volkan Oezdemir affiche fièrement son protège-dents orné d'une croix blanche sur fond rouge. Même à l'entraînement, comme ici.</figcaption>
+									</div>
+								</div>
+							</figure>
+
+                        
+
+                        <!-- <div style="padding:177.78% 0 0 0;" class="relative md:absolute md:top-1/2 md:-translate-y-1/2 md:left-3/4 md:w-80 mb-6 md:mb-0"><iframe src="https://player.vimeo.com/video/1099677027?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="EXPLAINERSTUDIO_AJM-CERVIN_MASTER" class=""></iframe></div><script src="https://player.vimeo.com/api/player.js"></script> -->
+
+                      
+
+                    </div>	
+
+
+
+		
+
+		
+
+	  <p class="text-lg font-light mb-6 ">
+		Challenge accepté. Si vous êtes journaliste et que vous êtes accompagné d’un photographe souhaitant déclencher ses flashs au Qatar sans risquer d’être arrêté, il vous faut obtenir une autorisation. Peu réputé en ce qui concerne le respect des droits humains et de la liberté d’expression, le pays aux moyens quasi illimités n’hésite pas à sortir son chéquier pour s’adjuger l’organisation de manifestations monstres dans le but de redorer son blason. Comme la Coupe de monde de football, en 2022, et désormais des combats de l’UFC.
+		</p>
+
+	
+
+	<figure class="pt-4 mx-0 pb-6">
+        <div class="container">
+            <div class="w-full">
+                <img src="img/this/webp/dscf0594.webp" alt="Statue de Hans Egede surplombant Nuuk">
+                <figcaption class="py-2 text-xs">La pointure des arts martiaux mixtes (MMA) est surnommée «No Time», en raison des KO expéditifs infligés à bon nombre de ceux qui ont osé la défier.</figcaption>
+            </div>
+        </div>
+    </figure>
+   
+
+    <p class="text-lg font-light mb-16 md:mb-20">
+        Problèmes en cascade: nos demandes adressées à différents ministères du royaume restent lettres mortes. Sans le tampon des autorités locales, impossible d’obtenir dans un délai aussi court une accréditation de la part de l’organisation américaine présidée par le truculent Dana White, un proche de Donald Trump. Tant pis. On décide d’y aller tout de même et d’improviser. 
+    </p>
+
+   
+
+
+</div>
+
+
+
+ <!-- Illustration entête chapitre 2-->
+<div class="-mx-4 md:flex flex-row relative overflow-hidden aspect-square md:aspect-video">
+	<!-- Video Wrapper -->
+	<div class="wrapper absolute inset-0 h-full">
+		
+		<!--<div class="absolute inset-0 w-full h-full bg-cover bg-center"
+			style="background-image: url('img/this/webp/r0005540.webp')">
+		</div>-->
+		<div class="absolute inset-0 w-full h-full bg-cover bg-center"
+			style="background-image: url('img/this/webp/r0005516.webp')">
+		</div>
+	</div>
+</div>
+
+        <!-- Texte chapitre 2 -->
+<div class="container mt-8 max-w-2xl relative">
+    <div class="text-center -mt-20 bg-white text-2xl md:text-5xl font-extrabold md:-mx-6 px-6 py-4 md:py-8  mb-4 md:mb-6"
+        >
+        <span>Transpirer au palace</span>
+
+    </div>
+
+    <p class="lettrine text-lg font-light mb-6">
+        Quelques jours et six heures de vol plus tard, nous traversons les couloirs du pharaonique aéroport international Hamad. Franchir la douane est une formalité. Ni vu ni connu, nous nous greffons aux proches de Volkan Oezdemir qui nous réceptionnent sur le parvis du Sheraton Grand Doha Resort, où loge le fighter depuis une petite semaine déjà. Nous traversons au pas de charge le complexe qui a accueilli en 2020 la conférence de paix entre les Etats-Unis et les talibans, durant laquelle s’était négocié le retrait des troupes américaines d’Afghanistan.
+    </p>
+
+	<figure class="pt-4 mx-0 pb-6 w-4/5 md:w-3/5 mx-auto">
+        <div class="container">
+            <div class="w-full">
+                <img src="img/this/webp/dscf0584.webp" alt="Statue de Hans Egede surplombant Nuuk">
+                <figcaption class="py-2 text-xs">Les salles du Sheraton Grand Doha Resort réservées aux athlètes ne sont pas accessibles au public. Plusieurs agents de sécurité montent la garde en permanence.</figcaption>
+            </div>
+        </div>
+    </figure>
+
+    <p class="text-lg font-light mb-6">
+        Nous entrons dans un salon verrouillé par quatre vigiles aussi sympathiques qu’une porte de prison. Aux murs, des peintures entourées par des cadres magnifiés à la feuille d’or. Au plafond, un lustre éclatant. Par terre, une moquette kitsch et deux combattants, en plus de Volkan, emmitouflés de la tête aux pieds dans des linges blancs, leur donnant des airs christiques. Personne ne parle. Il fait chaud. Très chaud. Dans les coins, on remarque des radiateurs d’appoint. Les sportifs sont en plein weight cutting, c’est-à-dire en perte de poids massive et ultrarapide.
+    </p>
+
+    <!-- DOUBLE -->
+    <figure class="-mx-0 lg:-mx-32 xl:-mx-64 pt-4 pb-6">
+        <div class="grid gap-4 md:grid-cols-2">
+            <div class="">
+                <img
+                src="img/this/webp/r0005536.webp"
+                alt="Glace arctique et icebergs au Groenland"
+                />
+                <!-- <figcaption class="py-2 text-xs">
+                Dans la partie laboratoire du bâtiment de Carrouge, Arnaud
+                Porta, diplômé en biologie de l'Université de Lausanne (UNIL),
+                aide un collaborateur à réaliser une huile de CBD.
+            </figcaption> -->
+        </div>
+        <div class="">
+            <img
+            src="img/this/webp/r0005508.webp"
+            alt="Port gelé au Groenland avec bateaux à quai"
+            />
+            <!-- <figcaption class="py-2 text-xs">
+            Chaque geste et chaque mesure compte. Arnaud Porta connaît ses
+            outils et veille au grain.
+        </figcaption> -->
+    </div>
+</div>
+<figcaption class="py-2 text-xs">Tandis que Volkan Oezdemir mène une guerre intérieure dans une salle surchauffée afin de transpirer et donc de perdre du poids, ses frères d’armes sont aux petits soins.</figcaption>
+</figure>
+
+<p class="text-lg font-light mb-6">
+    Rappelons les règles. Dans les sports dans lesquels il existe des catégories de poids, à l’instar du MMA, les concurrents doivent se présenter sur la balance en fonction de normes strictes. Volkan Oezdemir, qui est classé au neuvième rang des lourds légers, ne devra pas dépasser les 93,5 kilos lors de la pesée officielle, la veille de son combat. A quarante-­huit heures de ce pointage décisif, le Fribourgeois en fait huit de trop. Son soigneur et homme de confiance, Jusuf Alic, nous chuchote: «C’est la partie la plus difficile... Avant de combattre son adversaire, Volkan doit mobiliser son mental pour affronter son propre corps. Ce processus est extrêmement brutal pour l’organisme. Il ne va plus rien avaler jusqu’à la pesée, ni eau ni nourriture, et il va tout faire pour parallèlement s’assécher.»
+</p>
+
+<figure class="-mx-0 lg:-mx-32 xl:-mx-64 pt-4 pb-6">
+    <div class="container">
+        <div class="w-full">
+            <img
+            src="img/this/webp/r0005539.webp"
+            alt="Mie S. Winding, scientifique devant l'Institut des ressources naturelles"
+            />
+            <figcaption class="py-2 text-xs">A chaque fois que Volkan Oezdemir retire sa combinaison de sudation, des flots de sueur s’écoulent sur le sol.
+            </figcaption>
+        </div>
+    </div>
+</figure>
+
+<p class="text-lg font-light mb-6">
+    Pourquoi s’infliger cette torture, quoi qu’on en dise délétère pour la santé malgré un encadrement médical millimétré? «Entre la pesée et le combat, soit en une trentaine d’heures, il va reprendre tout le poids dont il s’est délesté en suivant scrupuleusement un plan progressif de réhydratation et d’alimentation», reprend le malabar de 52 ans à la sensibilité ésotérique d’un chaman. Ce Neuchâtelois, par ailleurs ceinture noire de kick-boxing, développe: «Au moment d’entrer dans l’octogone, il fera près de 10 kilos de plus que sur le papier. C’est autorisé par le règlement et cela lui donne l’avantage. Plus il est lourd, plus ses frappes seront puissantes.»
+</p>
+
+
+
+<figure class="-mx-0 lg:-mx-32 xl:-mx-64 pt-4 pb-6">
+        <div class="grid gap-4 md:grid-cols-2">
+            <div class="">
+                <img src="img/this/webp/dscf0581.webp" alt="Manifestants groenlandais lors de la manifestation">
+                <!-- <figcaption class="py-2 text-xs">
+                Dans la partie laboratoire du bâtiment de Carrouge, Arnaud
+                Porta, diplômé en biologie de l'Université de Lausanne (UNIL),
+                aide un collaborateur à réaliser une huile de CBD.
+            </figcaption> -->
+        </div>
+        <div class="">
+            <img src="img/this/webp/dscf0760.webp" alt="Manifestants groenlandais lors de la manifestation">
+            <!-- <figcaption class="py-2 text-xs">
+            Chaque geste et chaque mesure compte. Arnaud Porta connaît ses
+            outils et veille au grain.
+        </figcaption> -->
+    </div>
+</div>
+<figcaption class="py-2 text-xs">Le Romand peut compter sur une équipe soudée. Sur la première image, en rouge, Yusuf Alic, son soigneur neuchâtelois. Sur la seconde image, ses soldats. De gauche à droite: Naglis Kanišauskas, Mohammad Babadivand (son entraîneur) Victor de Almeida, Rafael Kveldstad et Najib Adams.</figcaption>
+</figure>
+
+<p class="text-lg font-light mb-6">
+    Pour réussir cette terrible course contre la montre, chacun a un rôle à jouer. Les frères d’armes suédois de Volkan Oezdemir (c’est là-bas que se trouve sa base d’entraînement), Naglis Kanišauskas, Najib Adams, Rafael Kveldstad et Victor de Almeida, lui badigeonnent le corps d’un gel transpirant puis lui enfilent une combinaison de sudation. Le Fribourgeois revêt par-­dessus un pantalon ample, un t-shirt, un pull, un bonnet, des couvertures de survie et des serviettes. Son entraîneur, Mohammad Babadivand, est le maître des horloges. Lorsque le son strident de l’alarme programmée sur son smartphone percute les tympans, le pugiliste doit changer de station: vélo d’intérieur, boxe et sauna portatif. Un chemin de croix réalisé dans un silence de cathédrale. A chaque fois qu’il se redresse, des flots de sueur s’écoulent sur le sol.
+</p>
+
+
+ <!-- DOUBLE -->
+    <figure class="-mx-0 lg:-mx-32 xl:-mx-64 pt-4 pb-6">
+        <div class="grid gap-4 md:grid-cols-2">
+            <div class="">
+                <img
+                src="img/this/webp/r0005502.webp"
+                alt="Manifestants groenlandais lors de la manifestation"
+                />
+                <!-- <figcaption class="py-2 text-xs">
+                Dans la partie laboratoire du bâtiment de Carrouge, Arnaud
+                Porta, diplômé en biologie de l'Université de Lausanne (UNIL),
+                aide un collaborateur à réaliser une huile de CBD.
+            </figcaption> -->
+        </div>
+        <div class="">
+            <img
+            src="img/this/webp/r0005491.webp"
+            alt="Manifestants groenlandais lors de la manifestation"
+            />
+            <!-- <figcaption class="py-2 text-xs">
+            Chaque geste et chaque mesure compte. Arnaud Porta connaît ses
+            outils et veille au grain.
+        </figcaption> -->
+    </div>
+</div>
+<figcaption class="py-2 text-xs">Dans une salle chauffée à plus de 40 degrés, Volkan Oezdemir, emmitouflé dans plusieurs couches, s'active pour fondre comme neige au soleil.</figcaption>
+</figure>
+
+
+
+
+    <p class="text-lg font-light mb-6">
+       La salle est en ébullition. Le thermomètre frôle les 43°C. Nous devons sortir de la pièce toutes les quinze minutes pour respirer et boire de l’eau. Eprouvante au-delà de l’imaginable, la scène paraît par moments irréelle. Pourtant, énormément de douceur et de tendresse se dégage des titans au chevet de leur maître. Un lui éponge délicatement le visage pour éviter que sa sueur ne lui coule dans les yeux. Un autre lui caresse les pieds en lui murmurant que tout ira bien. Volkan Oezdemir, dans un état méditatif profond, n’est pas seul dans sa guerre intérieure.
+    </p>
+
+    <figure class="-mx-0 lg:-mx-32 xl:-mx-64 pt-4 pb-6">
+        <div class="container">
+            <div class="w-full">
+                <img
+                src="img/this/webp/r0005540.webp"
+                alt="Statue de Hans Egede surplombant Nuuk"
+                />
+                <figcaption class="py-2 text-xs">Malgré un encadrement médical millimétré, le weight cutting, soit le fait de perdre du poids en se déshydratant abruptement, est une pratique très mauvaise pour la santé. Volkan Oezdemir souffre, mais tient bon.</figcaption>
+            </div>
+        </div>
+    </figure>
+
+    <p class="text-lg font-light mb-6">
+       L’état du combattant couché à côté du Suisse nous interpelle. Tagir Radzhabovich Ulanbekov est livide. Son esprit semble avoir quitté son corps. Le Russe vacille. Des réflexes vomitifs le font convulser. Jusuf Alic nous rassure: «Ses orteils sont encore rouges, relève-t-il. Cela veut dire que son sang circule correctement. J’ai déjà vu pire.» On décide de le croire.
+    </p>
+
+
+<p class="text-lg font-light mb-6">
+    Après une courte nuit, nous retrouvons les mêmes protagonistes dans le même décor effroyable. Volkan Oezdemir a bonne mine et il n’a plus «que» 2 kilos à perdre. Par contre, le lutteur originaire de la province majoritairement musulmane du Daghestan, dans les montagnes du Caucase du Nord-Est, en bordure de la mer Caspienne, fait sincèrement peur à voir. Cadavérique, il est porté d’un point à un autre par ses fidèles. «C’est inquiétant...» concède le thérapeute de l’Helvète.
+</p>
+
+<figure class="-mx-0 lg:-mx-32 xl:-mx-64 pt-4 pb-6">
+        <div class="grid gap-4 md:grid-cols-2">
+            <div class="">
+                <img src="img/this/webp/r0005544b.webp" alt="Manifestants groenlandais lors de la manifestation">
+                <!-- <figcaption class="py-2 text-xs">
+                Dans la partie laboratoire du bâtiment de Carrouge, Arnaud
+                Porta, diplômé en biologie de l'Université de Lausanne (UNIL),
+                aide un collaborateur à réaliser une huile de CBD.
+            </figcaption> -->
+        </div>
+        <div class="">
+            <img src="img/this/webp/r0005872.webp" alt="Manifestants groenlandais lors de la manifestation">
+            <!-- <figcaption class="py-2 text-xs">
+            Chaque geste et chaque mesure compte. Arnaud Porta connaît ses
+            outils et veille au grain.
+        </figcaption> -->
+		</div>
+	</div>
+		<figcaption class="py-2 text-xs">A quarante-huit heures de la pesée officielle, le Fribourgeois fait huit kilos de trop. Ses passages répétés sur la balance obsèdent son équipe, qui se réunit dans un instant solennel à la fin du dernier entraînement précédant le combat.</figcaption>
+	</figure>
+
+
+
+<p class="text-lg font-light mb-16 md:mb-20">
+   Le calvaire s’éternise. Le Russe ne parvient pas à atteindre son but. On croit comprendre qu’il implore son coach de tout arrêter. Pas question. Celui-ci dégaine son portable et passe un appel vidéo au père du combattant. Rafale verbale autoritaire. La pression, déjà étouffante, monte encore d’un cran: Khabib Nurmagomedov, l’une des plus grandes stars de l’histoire de l’UFC, apparaît à l’écran. Egalement originaire du Daghestan, il fait comprendre à son compatriote qu’il n’a d’autre choix que de se transcender. En jeu: l’honneur de son peuple. Sans dire un mot, Tagir Radzhabovich Ulanbekov traîne sa carcasse martyrisée jusqu’au sauna de fortune.
+</p>
+
+
+
+</div>
+
+<!-- Illustration entête chapitre 3-->
+<div class="-mx-4 md:flex flex-row relative overflow-hidden aspect-square md:aspect-video">
+	<!-- Video Wrapper -->
+	<div class="wrapper absolute inset-0 h-full">
+		
+		<div class="absolute inset-0 w-full h-full bg-cover bg-center"
+			style="background-image: url('img/this/webp/r0005611.webp')">
+		</div>
+	</div>
+</div>
+
+        <!-- Texte chapitre 3 -->
+<div class="container mt-8 max-w-2xl relative">
+    <div class="text-center -mt-20 bg-white text-2xl md:text-5xl font-extrabold md:-mx-6 px-6 py-4 md:py-8  mb-4 md:mb-6"
+        >
+        Rendre fiers sa femme et son fils
+    </div>
+
+    <p class="lettrine text-lg font-light mb-6">
+        Le lendemain, 9 heures. Tonnerre d’applaudissements! Volkan Oezdemir et le Russe valident leur pesée. Le Romand se précipite vers le gargantuesque buffet du Sheraton. Il souffre, c’est indéniable. Il prend néanmoins le temps de s’arrêter pour chaque fan. Il aligne les photos et les dédicaces. «C’est grâce à eux que je suis là», glisse-t-il. Humble et généreux. Le même avec tout le monde. La star est aux antipodes de certaines personnalités sulfureuses du milieu qui perdent le sens de la réalité au fil des succès.
+    </p>
+
+	<!-- DOUBLE -->
+    <figure class="-mx-0 lg:-mx-32 xl:-mx-64 pt-4 pb-6">
+        <div class="grid gap-4 md:grid-cols-2">
+            <div class="">
+                <img
+                src="img/this/webp/dscf0609.webp"
+                alt="Manifestants groenlandais lors de la manifestation"
+                />
+                <!-- <figcaption class="py-2 text-xs">
+                Dans la partie laboratoire du bâtiment de Carrouge, Arnaud
+                Porta, diplômé en biologie de l'Université de Lausanne (UNIL),
+                aide un collaborateur à réaliser une huile de CBD.
+            </figcaption> -->
+        </div>
+        <div class="">
+            <img
+            src="img/this/webp/dscf0611.webp"
+            alt="Manifestants groenlandais lors de la manifestation"
+            />
+            <!-- <figcaption class="py-2 text-xs">
+            Chaque geste et chaque mesure compte. Arnaud Porta connaît ses
+            outils et veille au grain.
+        </figcaption> -->
+		</div>
+	</div>
+		<figcaption class="py-2 text-xs">Humble et reconnaissant, la star prend toujours du temps pour ses fans, ici venus de Chine pour le rencontrer. Même si cela retarde le premier repas suivant son jeûne si éprouvant.</figcaption>
+	</figure>
+
+    <p class="text-lg font-light mb-6">
+        Volkan Oezdemir est d’extraction modeste. Il connaît ses intérêts et a par conséquent appris à côtoyer ceux qui se gavent et amassent les tigres dans leur propriété des Emirats arabes unis comme un gamin collectionnerait des vignettes Panini. Mais c’est auprès des gens qui, comme lui, doivent lutter pour survivre qu’il se sent à sa place.
+    </p>
+
+	<figure class="pt-4 mx-0 pb-6 w-3/5 mx-auto">
+        <div class="container">
+            <div class="w-full">
+                <img src="img/this/webp/avec_madame.webp" alt="Statue de Hans Egede surplombant Nuuk">
+                <figcaption class="py-2 text-xs">Volkan Oezdemir et sa femme, Bruna, sont les heureux parents du petit Ethan, 4 mois.</figcaption>
+            </div>
+        </div>
+    </figure>
+
+	<p class="text-lg font-light mb-6">
+		Entre deux shakers riches en sucre, nous le faisons parler de son fils, Ethan, 4 mois, et de son épouse, Bruna. «J’ai de la chance d’avoir une femme aussi exceptionnelle qu’elle, lâche-t-il. Pendant que je suis ici, elle s’occupe de notre nouveau chez-nous, au Mouret, dans la Sarine. Elle gère tout lors de mes absences. Y compris les nuits de notre bébé qui, heureusement, dort plutôt bien. Je veux rendre ma famille fière.» La parenthèse émotion se referme aussi rapidement qu’elle s’était ouverte: «Maintenant, je vais manger, me reposer et, demain, je mettrai KO mon adversaire.»
+	</p>
+
+	
+
+	
+
+    <!-- DOUBLE -->
+    <figure class="-mx-0 lg:-mx-32 xl:-mx-64 pt-4 pb-4">
+        <div class="grid gap-4 md:grid-cols-2">
+            <div class="">
+                <img
+                src="img/this/webp/r0005626.webp"
+                alt="Manifestants groenlandais lors de la manifestation"
+                />
+                <!-- <figcaption class="py-2 text-xs">
+                Dans la partie laboratoire du bâtiment de Carrouge, Arnaud
+                Porta, diplômé en biologie de l'Université de Lausanne (UNIL),
+                aide un collaborateur à réaliser une huile de CBD.
+            </figcaption> -->
+        </div>
+        <div class="">
+            <img
+            src="img/this/webp/dscf0825.webp"
+            alt="Manifestants groenlandais lors de la manifestation"
+            />
+            <!-- <figcaption class="py-2 text-xs">
+            Chaque geste et chaque mesure compte. Arnaud Porta connaît ses
+            outils et veille au grain.
+        </figcaption> -->
+    </div>
+</div>
+
+</figure>
+
+<figure class="-mx-0 lg:-mx-32 xl:-mx-64 pb-6">
+        <div class="container">
+            <div class="w-full">
+                <img src="img/this/webp/r0005655.webp" alt="Statue de Hans Egede surplombant Nuuk">
+                <figcaption class="py-2 text-xs">La veille de son combat, le Fribourgeois a reçu les honneurs de la Confédération. L’ambassadrice de Suisse au Qatar, Florence Tinguely Mattli (robe rouge) et la consule, Yvonne Zaugg (maillot de la Nati), sont venues lui témoigner leur soutien.</figcaption>
+            </div>
+        </div>
+    </figure>
+
+
+
+<p class="text-lg font-light mb-16 md:mb-20">
+    Nous le quittons pour mieux le retrouver l’après-midi. Le trentenaire qui rêvait enfant de devenir professeur d’histoire a repris des couleurs. Il rencontre l’ambassadeure de Suisse au Qatar, Florence Tinguely Mattli. Aux côtés de la diplomate, la consule, Yvonne Zaugg. Une discussion informelle d’une heure, durant laquelle le trio disserte diététique, actualité, stratégie d’influence et sponsoring. De précieux liens se nouent. Tous acceptent de prendre la pose pour L’illustré, les poings en l’air. «No Time» est touché par cette reconnaissance inédite de la Confédération. Quand il entrera dans l’arène, c’est la Suisse entière qui sera derrière lui.
+</p>
+
+</div>
+
+<!-- Illustration entête chapitre 4-->
+<div class="-mx-4 md:flex flex-row relative overflow-hidden aspect-square md:aspect-video">
+	<!-- Video Wrapper -->
+	<div class="wrapper absolute inset-0 h-full">
+		
+		<!--<div class="absolute inset-0 w-full h-full bg-cover bg-center"
+			style="background-image: url('img/this/webp/r0005759.webp')">
+		</div>-->
+		<!--<div class="absolute inset-0 w-full h-full bg-cover bg-center"
+			style="background-image: url('img/this/webp/ring.webp')">
+		</div>-->
+		<div class="absolute inset-0 w-full h-full bg-cover bg-center"
+			style="background-image: url('img/this/webp/face2face4k.webp')">
+		</div>
+	</div>
+</div>
+
+        <!-- Texte chapitre 4 -->
+<div class="container mt-8 max-w-2xl relative">
+    <div class="text-center -mt-20 bg-white text-2xl md:text-5xl font-extrabold md:-mx-6 px-6 py-4 md:py-8  mb-4 md:mb-6"
+        >
+       Le volcan fribourgeois entre en éruption
+    </div>
+
+    <p class="lettrine text-lg font-light mb-6">
+       «It’s time (c’est le moment, ndlr)!» Bruce Buffer, légendaire commentateur de l’UFC, s’époumone en ligne, où il est suivi par plus de 3 millions de personnes, toutes plateformes confondues. Volkan Oezdemir est prêt. Le combat est sold out et nous n’avons pas de billet. Nous trouvons un site de revente moins louche que les autres. La douloureuse: 400 francs.
+    </p>
+
+	<figure class="pt-4 mx-0 pb-6 -mx-0 lg:-mx-32 xl:-mx-64">
+        <div class="container">
+            <div class="w-full">
+                <img src="img/this/webp/ring.webp" alt="Statue de Hans Egede surplombant Nuuk">
+                <figcaption class="py-2 text-xs">A l’intérieur de l’arène ABHA de Doha, la clameur des plus de 7000 spectateurs, venus des quatre coins du monde pour assouvir leur soif de violence, prend aux tripes.</figcaption>
+            </div>
+        </div>
+    </figure>
+
+    
+
+
+
+<p class="text-lg font-light mb-6">
+    Nous retenons notre souffle jusqu’au contrôle des entrées. Nos codes QR sont confirmés. Le Fribourgeois apparaîtra en seconde partie de soirée. Avant lui, le Russe Tagir Radzhabovich Ulanbekov est revenu d’entre les morts. Il affronte le Japonais Kyoji Horiguchi, une étoile montante de la discipline. Ce dernier prend tout de suite l’avantage sur l’homme dont la bravoure nous a marqués au fer rouge. Soumis par étranglement, le Daghestanais s’éclipse sur la pointe des pieds, en perdant magnifique.
+</p>
+
+<!--<div class="mt-8 -mx-0 lg:-mx-32 xl:-mx-64 relative aspect-video mb-8">
+    <iframe
+    src="https://player.vimeo.com/video/1063121193?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479"
+    class="absolute top-0 left-0 w-full h-full"
+    frameborder="0"
+    allow="autoplay; fullscreen; clipboard-write; encrypted-media"
+    title="Alessia Plan 2">
+</iframe>
+</div>-->
+
+	<p class="text-lg font-light mb-6">
+			C’est le tour de Volkan Oezdemir. Il débarque avec fracas, tout comme son opposant. Les deux hommes se foncent dessus. Alonzo Menifield décoche un coup de poing qui déstabilise le Suisse. Cri d’effroi. Mais le Roger Federer du MMA se reprend et déborde le pauvre Américain, complètement dépassé. Un coup de genou au visage dévastateur et une avalanche de crochets le mettent au tapis.
+	</p>
+
+
+
+	<div class="container max-w-2xl relative pt-4">
+
+
+		
+
+		
+
+		<div class="mb-10 md:-translate-x-1/4" style="padding:56.25% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1142026632?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="win"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
+
+
+		<!--<figure class="mx-auto w-4/5 md:w-80 mb-6 lg:absolute lg:-right-28 xl:-right-48 relative md:top-1/2 md:-translate-y-1/2">
+                            
+			<img src="img/this/webp/r0005834.webp" alt="">
+			<figcaption class="py-2 text-xs">Piolet, pantalon, chaussures, corde, chapeau: voici l’équipement d’un alpiniste du milieu du XIXe siècle.</figcaption>
+			
+		</figure>-->
+
+
+		
+
+
+
+		<p class="text-lg font-light mb-6 lg:w-3/5">
+			Une minute et vingt-sept secondes. C’est tout ce qu’il aura fallu à Volkan Oezdemir pour signer son retour au meilleur niveau. Des mois de sacrifices pour huitante-sept secondes. Absurde? Au contraire, sublime! La foule exulte. Les réseaux sociaux crépitent. Attention: en coulisse, il ordonne aux siens de ne pas laisser exploser leur joie par respect pour le vaincu. «Volki is back» et peut rêver, de nouveau, des sommets.
+		</p>
+
+		<!-- VIDEO INSIDER	-->
+		<figure class="mx-auto w-full sm:w-60 md:w-80 mb-16 md:mb-6 lg:absolute lg:-right-28 xl:-right-48 relative md:top-0 pt-4">
+				<div style="padding:176.47% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1142022865?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="win-insider"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
+			<figcaption class="py-2 text-xs">Après avoir mis KO son adversaire Alonzo Menifield en 87 secondes, le volcan fribourgeois est célébré par les spectateurs se trouvant sur le chemin des vestiaires.
+			</figcaption>
+		</figure>
+
+		
+	</div>
+
+
+
+
+</div>
+
+<!-- Illustration entête chapitre 5-->
+<div class="-mx-4 md:flex flex-row relative overflow-hidden aspect-square md:aspect-video">
+	<!-- Video Wrapper -->
+	<div class="wrapper absolute inset-0 h-full">
+		
+		<div class="absolute inset-0 w-full h-full bg-cover bg-center"
+			style="background-image: url('img/this/webp/r0005958.webp')">
+		</div>
+	</div>
+</div>
+
+        <!-- Texte chapitre 5 -->
+<div class="container mt-8 max-w-2xl relative">
+    <div class="text-center -mt-20 bg-white text-2xl md:text-5xl font-extrabold md:-mx-6 px-6 py-4 md:py-8  mb-4 md:mb-6"
+        >
+        Gros billets, gavage et rêve de ceinture
+    </div>
+
+    <p class="lettrine text-lg font-light mb-6">
+       Une ambition que le gagnant nous confirmera dans l’heure. Au calme, il pioche dans une pizza Margherita, une autre aux jalapeños, des pâtes Alfredo, un hamburger et du poulet grillé. «Je veux approcher le top 5 à l’occasion de mon prochain combat, insiste-t-il. Puis c’est la ceinture que j’irai arracher.» Combien sa prestation étourdissante lui a-t-elle rapporté? Un site spécialisé avance la somme de 215 000 francs. Un montant repris par la RTS. Volkan Oezdemir, qui souligne n’avoir rien à cacher, rectifie: «J’ai gagné entre 400 000 et 500 000 francs. Il faut ensuite déduire les frais, les taxes et tout ce que je reverse à mon équipe.»
+    </p>
+
+
+
+    <!-- DOUBLE -->
+    <figure class="-mx-0 lg:-mx-32 xl:-mx-64 pt-4 pb-6">
+        <div class="grid gap-4 md:grid-cols-2">
+            <div class="">
+                <img
+                src="img/this/webp/r0005902.webp"
+                alt="Vestiaire du Fight Club Nanoq"
+                />
+                <!-- <figcaption class="py-2 text-xs">
+                Dans la partie laboratoire du bâtiment de Carrouge, Arnaud
+                Porta, diplômé en biologie de l'Université de Lausanne (UNIL),
+                aide un collaborateur à réaliser une huile de CBD.
+            </figcaption> -->
+        </div>
+        <div class="">
+            <img
+            src="img/this/webp/r0005930.webp"
+            alt="Salle d'entraînement du Fight Club Nanoq"
+            />
+            <!-- <figcaption class="py-2 text-xs">
+            Chaque geste et chaque mesure compte. Arnaud Porta connaît ses
+            outils et veille au grain.
+        </figcaption> -->
+    </div>
+</div>
+<figcaption class="py-2 text-xs">Par respect pour le vaincu, Volkan Oezdemir a interdit aux siens de fêter sa victoire dans les coulisses. De retour au palace, chacun peut enfin laisser éclater sa joie. Tout le monde se rassemble dans la chambre du champion pour regarder les premières réactions publiées sur les réseaux sociaux.</figcaption>
+</figure>
+
+ <p class="text-lg font-light mb-6">
+      Après une nuit sans sommeil, Volkan Oezdemir trépigne à l’idée de s’installer en business, dans le vol qui le ramène au pays. Cointrin. Après le sable, la neige. «Cela fait du bien d’être à la maison», s’exclame-t-il. A quoi vont ressembler ses prochains jours? «Redescendre, ce n’est jamais facile après un moment aussi fort, confie-t-il. Je vais retrouver ma femme et mon fils.» Il se marre: «Pendant une semaine, je vais manger sans réfléchir... Je vais aussi profiter de cette période de pause pour envisager de me faire opérer afin de soigner une vieille blessure à la cheville. J’avoue que, depuis des mois, chaque pas me fait mal.» Impérial. 
+    </p>
+
+
+	<figure class="pt-4 mx-0 pb-6 -mx-0 lg:-mx-32 xl:-mx-64">
+        <div class="container">
+            <div class="w-full">
+                <img src="img/this/webp/r0005975.webp" alt="Statue de Hans Egede surplombant Nuuk">
+                <figcaption class="py-2 text-xs">Le repos du guerrier. Quelques heures seulement après sa performance, Volkan Oezdemir peut enfin s'allonger en business dans l'avion qui le ramène au pays.</figcaption>
+            </div>
+        </div>
+    </figure>
+
+	<hr class="mb-12 mt-8 md:mt-12">
+
+	<iframe id="poll-iframe" src="https://storytelling.blick.ch/fr/__is_embed_somewhere/bl-tools-client-poll/?pollDoc=9VRq5zEpEKV6V9h77VDV" frameborder="0" class="w-full mt-12" style="height:320px; border: none;"></iframe>
+
+	
+
+{# <div class="spacer h-12 md:h-16"></div> #}
+</div>
+
+
+
+
+
+
+
+<!-- END OF CONTENT -->
+</div>
+
+
+
+<!-- CREDITS -->
+<div class="container max-w-screen-2xl px-4 relative bg-white">
+
+
+    <div class="container max-w-2xl pt-12">
+
+
+
+
+        {{ block("credits") }}
+
+        <div class="spacer h-16 md:h-36"></div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="container max-w-screen-2xl relative bg-slate-200">
+    {{ block("footer_logo") }}
+
+    <div class="bg-gray-200 px-4">
+        {{ block("footer_menu") }}
+    </div>
+</footer>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.7/ScrollMagic.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/2.0.3/waypoints.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/StephanWagner/jBox@v1.3.3/dist/jBox.all.min.js"></script>
+<script src="js/counter-up.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.7/plugins/animation.gsap.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.7/plugins/debug.addIndicators.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/apexcharts"></script>
+<script src="js/vendor/modernizr-3.11.2.min.js"></script>
+<script src="js/header.js"></script>
+<!-- <script src="js/charts.js"></script> -->
+<script src="js/main.js"></script>
+<script type="text/javascript" src="https://www.blick.ch/assets/iframeHeightAdjustment.js"></script>
+</div>
+</body>
+</html>

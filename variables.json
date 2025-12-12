@@ -1,0 +1,27 @@
+{
+  "title": "Volkan Oezdemir n'a pas dit son dernier round",
+  "titlesocial": "Volkan Oezdemir n'a pas dit son dernier round",
+  "description": "Le combattant fribourgeois à l’Ultimate Fighting Championship (UFC) Volkan Oezdemir affrontait son destin en même temps que l’Américain Alonzo Menifield, le 22 novembre dernier, au Qatar.",
+  "authors": {
+    "photos": "Adrien Perritaz",
+    "videos": null,
+    "writer": {
+      "fname": "Antoine",
+      "lname": "Hürlimann",
+      "title": "Journaliste Blick",
+      "filetype": "png",
+      "url": "https://www.blick.ch/fr/auteurs/alessia-barbezat-journaliste-blick-id19642404.html"
+    },
+    "dev": "César Greppin"
+  },
+  "imgSocial": "social.jpg",
+  "headertheme": "neg",
+  "blickWhite": true,
+  "blickBlack": false,
+  "headerBoxed": false,
+  "pubDate": "2020-07-23T11:00:00+00:00",
+  "partner": {
+    "logo": "img/empty.png",
+    "link": "https://www.blick.ch/"
+  }
+}
